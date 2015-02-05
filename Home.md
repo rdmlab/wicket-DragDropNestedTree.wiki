@@ -8,4 +8,4 @@ This tree is useful for records which recursively contain a list of sub records 
 You can drag-drop the items in the list to change their parents. 
 
 
-![Alt text](/master/screenshot.png?raw=true "Optional Title")
+![Alt text](/screenshot.png?raw=true "Optional Title")
